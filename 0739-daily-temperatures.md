@@ -22,7 +22,7 @@ Each index is pushed and popped at most once, so the whole pass is linear.
 ## Code
 
 Time complexity: `O(n)`  
-Space complexity: `O(h)`
+Space complexity: `O(n)`
 
 ```python
 # Python 3
