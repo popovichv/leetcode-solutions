@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (69)
+## Solved (70)
 
 | #    | Problem                                                                                                                                 | Difficulty | Topics                                              | Time               | Space        |
 | ---- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ------------------ | ------------ |
@@ -92,6 +92,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 735  | [Asteroid Collision](problems/0735-asteroid-collision.md)                                                                               | Medium     | Array, Stack, Simulation                            | `O(n)`             | `O(n)`       |
 | 739  | [Daily Temperatures](problems/0739-daily-temperatures.md)                                                                               | Medium     | Array, Stack, Monotonic Stack                       | `O(n)`             | `O(n)`       |
 | 875  | [Koko Eating Bananas](problems/0875-koko-eating-bananas.md)                                                                             | Medium     | Array, Binary Search                                | `O(n*logm)`        | `O(1)`       |
+| 901  | [Online Stock Span](problems/0901-online-stock-span.md)                                                                                 | Medium     | Stack, Monotonic Stack                              | `O(1)`             | `O(n)`       |
 | 912  | [Sort an Array](problems/0912-sort-an-array.md)                                                                                         | Medium     | Array, Sorting, Merge Sort                          | `O(n*logn)`        | `O(n)`       |
 | 973  | [k Closest Points to Origin](problems/0973-k-closest-points-to-origin.md)                                                               | Medium     | Array, Heap, Quickselect                            | `O(n)`             | `O(n)`       |
 | 1046 | [Last Stone Weight](problems/1046-last-stone-weight.md)                                                                                 | Easy       | Array, Heap                                         | `O(n*logn)`        | `O(1)`       |
