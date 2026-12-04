@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (73)
+## Solved (74)
 
 | #    | Problem                                                                                                                                 | Difficulty | Topics                                              | Time               | Space        |
 | ---- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ------------------ | ------------ |
@@ -94,6 +94,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 707  | [Design Linked List](problems/0707-design-linked-list.md)                                                                               | Medium     | Linked List, Design                                 | `O(1)`             | `O(n)`       |
 | 735  | [Asteroid Collision](problems/0735-asteroid-collision.md)                                                                               | Medium     | Array, Stack, Simulation                            | `O(n)`             | `O(n)`       |
 | 739  | [Daily Temperatures](problems/0739-daily-temperatures.md)                                                                               | Medium     | Array, Stack, Monotonic Stack                       | `O(n)`             | `O(n)`       |
+| 853  | [Car Fleet](problems/0853-car-fleet.md)                                                                                                 | Medium     | Array, Stack, Sorting, Monotonic Stack              | `O(n*logn)`        | `O(n)`       |
 | 875  | [Koko Eating Bananas](problems/0875-koko-eating-bananas.md)                                                                             | Medium     | Array, Binary Search                                | `O(n*logm)`        | `O(1)`       |
 | 901  | [Online Stock Span](problems/0901-online-stock-span.md)                                                                                 | Medium     | Stack, Monotonic Stack                              | `O(1)`             | `O(n)`       |
 | 912  | [Sort an Array](problems/0912-sort-an-array.md)                                                                                         | Medium     | Array, Sorting, Merge Sort                          | `O(n*logn)`        | `O(n)`       |
