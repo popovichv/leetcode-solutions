@@ -27,11 +27,12 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (74)
+## Solved (75)
 
 | #    | Problem                                                                                                                                 | Difficulty | Topics                                              | Time               | Space        |
 | ---- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ------------------ | ------------ |
 | 1    | [Two Sum](problems/0001-two-sum.md)                                                                                                     | Easy       | Array, Hash Table                                   | `O(n)`             | `O(n)`       |
+| 2    | [Add Two Numbers](problems/0002-add-two-numbers.md)                                                                                     | Medium     | Linked List, Math                                   | `O(max(n, m))`     | `O(1)`       |
 | 11   | [Container With Most Water](problems/0011-container-with-most-water.md)                                                                 | Medium     | Array, Two Pointers                                 | `O(n)`             | `O(1)`       |
 | 14   | [Longest Common Prefix](problems/0014-longest-common-prefix.md)                                                                         | Easy       | String                                              | `O(s*m)`           | `O(m)`       |
 | 19   | [Remove Nth Node From End of List](problems/0019-remove-nth-node-from-end-of-the-list.md)                                               | Medium     | Linked List, Two Pointers                           | `O(n)`             | `O(1)`       |
