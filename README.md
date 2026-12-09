@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (77)
+## Solved (78)
 
 | #    | Problem                                                                                                                                                                         | Difficulty | Topics                                              | Time               | Space        |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ------------------ | ------------ |
@@ -45,6 +45,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 39   | [Combination Sum](problems/0039-combination-sub.md)                                                                                                                             | Medium     | Array, Backtracking                                 | `O(n^(T/M + 1))`   | `O((T/M)^2)` |
 | 41   | [First Missing Positive](problems/0041-first-missing-positive.md)                                                                                                               | Hard       | Array, Hash Table                                   | `O(n)`             | `O(1)`       |
 | 49   | [Group Anagrams](problems/0049-group-anagrams.md)                                                                                                                               | Medium     | String, Hash Table, Array, Sorting                  | `O(n*k*logk)`      | `O(n*k)`     |
+| 55   | [Maximum Subarray](problems/0055-maximum-subarray.md)                                                                                                                           | Medium     | Array, Dynamic Programming, Divide and Conquer      | `O(n)`             | `O(1)`       |
 | 70   | [Climbing Stairs](problems/0070-climbing-stairs.md)                                                                                                                             | Easy       | Dynamic Programming, Memoization                    | `O(n)`             | `O(n)`       |
 | 71   | [Simplify Path](problems/0071-simplify-path.md)                                                                                                                                 | Medium     | String, Stack                                       | `O(n)`             | `O(n)`       |
 | 74   | [Search a 2D Matrix](problems/0074-search-a-2d-matrix.md)                                                                                                                       | Medium     | Array, Binary Search, Matrix                        | `O(log(m*n))`      | `O(1)`       |
