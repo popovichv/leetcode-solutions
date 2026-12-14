@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (81)
+## Solved (82)
 
 | #    | Problem                                                                                                                                                                         | Difficulty | Topics                                                                 | Time               | Space          |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------- | ------------------ | -------------- |
@@ -69,6 +69,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 150  | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md)                                                                                           | Medium     | Array, Math, Stack                                                     | `O(n)`             | `O(n)`         |
 | 153  | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array.md)                                                                                   | Medium     | Array, Binary Search                                                   | `O(logn)`          | `O(1)`         |
 | 155  | [Min Stack](problems/0155-min-stack.md)                                                                                                                                         | Medium     | Stack, Design                                                          | `O(1)`             | `O(n)`         |
+| 167  | [Two Sum II - Input Array Is Sorted](problems/0167-two-sum-II-input-array-is-sorted.md)                                                                                         | Medium     | Array, Two Pointers                                                    | `O(n)`             | `O(1)`         |
 | 169  | [Majority Element](problems/0169-majority-element.md)                                                                                                                           | Easy       | Array, Hash Table                                                      | `O(n)`             | `O(n)`         |
 | 199  | [Binary Tree Right Side View](problems/0199-binary-tree-right-side-view.md)                                                                                                     | Medium     | Tree, Binary Tree, BFS, DFS                                            | `O(n)`             | `O(n)`         |
 | 206  | [Reverse Linked List](problems/0206-reverse-linked-list.md)                                                                                                                     | Easy       | Linked List, Recursion                                                 | `O(n)`             | `O(1)`         |
