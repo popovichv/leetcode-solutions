@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (82)
+## Solved (83)
 
 | #    | Problem                                                                                                                                                                         | Difficulty | Topics                                                                 | Time               | Space          |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------- | ------------------ | -------------- |
@@ -36,6 +36,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 3    | [Longest Substring Without Repeating Characters](problems/0003-longest-substring-without-repeating-characters.md)                                                               | Medium     | Hash Table, String, Sliding Window                                     | `O(n)`             | `O(min(n, k))` |
 | 11   | [Container With Most Water](problems/0011-container-with-most-water.md)                                                                                                         | Medium     | Array, Two Pointers                                                    | `O(n)`             | `O(1)`         |
 | 14   | [Longest Common Prefix](problems/0014-longest-common-prefix.md)                                                                                                                 | Easy       | String                                                                 | `O(s*m)`           | `O(m)`         |
+| 15   | [3Sum](problems/0015-3sum.md)                                                                                                                                                   | Medium     | Array, Two Pointers, Sorting                                           | `O(n²)`            | `O(1)`         |
 | 19   | [Remove Nth Node From End of List](problems/0019-remove-nth-node-from-end-of-the-list.md)                                                                                       | Medium     | Linked List, Two Pointers                                              | `O(n)`             | `O(1)`         |
 | 20   | [Valid Parenthesis](problems/0020-valid-parenthesis.md)                                                                                                                         | Easy       | String, Stack                                                          | `O(n)`             | `O(n)`         |
 | 21   | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists.md)                                                                                                               | Easy       | Linked List                                                            | `O(n+m)`           | `O(1)`         |
