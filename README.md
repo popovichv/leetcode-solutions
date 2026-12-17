@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (85)
+## Solved (86)
 
 | #    | Problem                                                                                                                                                                         | Difficulty | Topics                                                                 | Time               | Space          |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------- | ------------------ | -------------- |
@@ -74,6 +74,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 169  | [Majority Element](problems/0169-majority-element.md)                                                                                                                           | Easy       | Array, Hash Table                                                      | `O(n)`             | `O(n)`         |
 | 199  | [Binary Tree Right Side View](problems/0199-binary-tree-right-side-view.md)                                                                                                     | Medium     | Tree, Binary Tree, BFS, DFS                                            | `O(n)`             | `O(n)`         |
 | 206  | [Reverse Linked List](problems/0206-reverse-linked-list.md)                                                                                                                     | Easy       | Linked List, Recursion                                                 | `O(n)`             | `O(1)`         |
+| 209  | [Minimum Size Subarray Sum](problems/0209-minimum-size-subarray-sum.md)                                                                                                         | Medium     | Array, Binary Search, Sliding Window, Prefix Sum                       | `O(n)`             | `O(1)`         |
 | 215  | [Kth Largest Element in an Array](problems/0215-kth-largest-element-in-an-array.md)                                                                                             | Medium     | Array, Quickselect, Dutch National Flag Algorithm                      | `O(n)`             | `O(logn)`      |
 | 217  | [Contains Duplicate](problems/0217-contains-duplicate.md)                                                                                                                       | Easy       | Array, Hash Table, Sorting                                             | `O(n)`             | `O(n)`         |
 | 219  | [Contains Duplicate II](problems/0219-contains-duplicate-ll.md)                                                                                                                 | Easy       | Array, Sliding Window, Hash Table                                      | `O(n)`             | `O(k)`         |
