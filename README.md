@@ -27,7 +27,7 @@ code it describes.
 
 The Solved table below is generated from these files using `update_readme.py` script.
 
-## Solved (86)
+## Solved (87)
 
 | #    | Problem                                                                                                                                                                         | Difficulty | Topics                                                                 | Time               | Space          |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------- | ------------------ | -------------- |
@@ -110,6 +110,7 @@ The Solved table below is generated from these files using `update_readme.py` sc
 | 912  | [Sort an Array](problems/0912-sort-an-array.md)                                                                                                                                 | Medium     | Array, Sorting, Merge Sort                                             | `O(n*logn)`        | `O(n)`         |
 | 918  | [Maximum Sum Circular Subarray](problems/0918-maximum-sum-circular-subarray.md)                                                                                                 | Medium     | Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue | `O(n)`             | `O(1)`         |
 | 973  | [k Closest Points to Origin](problems/0973-k-closest-points-to-origin.md)                                                                                                       | Medium     | Array, Heap, Quickselect                                               | `O(n)`             | `O(n)`         |
+| 978  | [Longest Turbulent Subarray](problems/0978-longest-turbulent-subarray.md)                                                                                                       | Medium     | Array, Dynamic Programming, Sliding Window                             | `O(n)`             | `O(1)`         |
 | 1046 | [Last Stone Weight](problems/1046-last-stone-weight.md)                                                                                                                         | Easy       | Array, Heap                                                            | `O(n*logn)`        | `O(1)`         |
 | 1299 | [Replace Elements with Greatest Element on Right Side](problems/1299-replace-elements-with-greatest-element-on-right-side.md)                                                   | Easy       | Array                                                                  | `O(n)`             | `O(1)`         |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.md) | Medium     | Array, Sliding Window, Hash Table                                      | `O(n)`             | `O(1)`         |
